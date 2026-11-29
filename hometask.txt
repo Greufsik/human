@@ -1,0 +1,15 @@
+Сравнение master и origin/demo после слияния hat и boots_buttons:
+Файл human.txt одинаковый: рисунок человека совпадает. В README ветки master в первом предложении дополнительно указаны пуговицы на куртке («with nice buttons on his jacket (buttons branch)»); в demo этой фразы нет. Истории веток тоже различаются: до добавления этого файла в master есть 5 коммитов, отсутствующих в demo, а в demo — 2 коммита, отсутствующих в master.
+
+В истории итоговой ветки master удалённого репозитория — 11 коммитов. Сообщения коммитов:
+- Add hometask answers
+- Merge branch 'boots_buttons'
+- Merge remote-tracking branch 'origin/hat'
+- Merge remote-tracking branch 'origin/buttons' into boots_buttons
+- Merge remote-tracking branch 'origin/boots' into boots_buttons
+- fix readme
+- dots
+- README added
+- boots
+- heat added
+- init
